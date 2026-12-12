@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dragon Ball Comic Universe | Home</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg comic-nav sticky-top">
+        <div class="container">
+            <a class="navbar-brand fs-2 text-dark" href="index.html">✪ DRAGON BALL ZINE</a>
+            <button class="navbar-toggler border-dark" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <div class="navbar-nav ms-auto">
+                    <a class="nav-link active" href="index.html">Home</a>
+                    <a class="nav-link" href="pages/dragonballs.html">The 7 Dragon Balls</a>
+                    <a class="nav-link" href="pages/characters.html">Characters</a>
+                    <a class="nav-link" href="pages/episodes.html">Anime Episodes</a>
+                    <a class="nav-link" href="pages/login.html">Z-Fighter Login</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container my-4">
+        <div class="comic-panel p-4 bg-white">
+            <div class="row align-items-center">
+                <div class="col-lg-7">
+                    <span class="badge bg-danger border border-dark fs-6 mb-2">ISSUE #01 • CAPSULE CORP ARCHIVES</span>
+                    <h1 class="display-3 text-warning" style="-webkit-text-stroke: 2px #111;">SUMMON THE ETERNAL DRAGON!</h1>
+                    <div class="speech-bubble my-3">
+                        "Gather all 7 mystical Dragon Balls scattered across Earth, speak the secret password, and Shenron will grant your ultimate wish!"
+                    </div>
+                    <a href="#radar-game" class="btn btn-warning btn-comic me-2 mb-2">PLAY DRAGON RADAR</a>
+                    <a href="pages/login.html" class="btn btn-danger btn-comic me-2 mb-2">Z-FIGHTER LOGIN</a>
+                    <a href="pages/dragonballs.html" class="btn btn-primary btn-comic mb-2">ALL 7 BALLS LORE</a>
+                </div>
+                <div class="col-lg-5 mt-3 mt-lg-0 text-center">
+                    <img src="images/hero-banner.avif" alt="Goku and Dragon Balls" class="img-fluid border border-dark border-4" onerror="this.src='https://placehold.co/500x320/ff6b00/111111?text=INSERT+HERO+BANNER.JPG'">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="container my-5">
+        <div class="comic-panel p-4 bg-white">
+            <div class="d-flex flex-wrap justify-content-between align-items-center border-bottom border-dark border-3 pb-2 mb-4">
+                <h2 class="text-danger m-0">🟠 WHAT ARE THE DRAGON BALLS?</h2>
+                <a href="pages/dragonballs.html" class="btn btn-warning btn-comic btn-sm">VIEW ALL 7 BALLS →</a>
+            </div>
+
+            <div class="row g-4 align-items-center">
+     
+                <div class="col-md-5 text-center">
+                    <img src="images/ballset.webp" alt="All Seven Dragon Balls" class="img-fluid border border-dark border-4 mb-2" onerror="this.src='https://placehold.co/450x280/ffd000/111111?text=DRAGON+BALLS+SET.JPG'">
+                    <p class="small fw-bold mb-0">7 Star-Marked Orbs • Earth & Namekian Relics</p>
+                </div>
+
+                <div class="col-md-7">
+                    <p class="fs-5 fw-bold">
+                        Dragon Balls are seven crystalline, orange orbs containing one to seven red stars at their center. Originally crafted on Earth by Kami (and later upgraded by Dende), uniting all seven summons the wish-granting dragon <strong>Shenron</strong>.
+                    </p>
+                    <ul class="fs-6 fw-bold mb-3">
+                        <li><strong>How They Work:</strong> Once a wish is granted, the orbs shoot into the sky, scatter across the planet, and turn into ordinary stone for one year.</li>
+                        <li><strong>The 4-Star Ball:</strong> Goku's most cherished treasure, passed down from his adoptive Grandpa Gohan.</li>
+                        <li><strong>Beyond Earth:</strong> Namek features larger Dragon Balls that summon Porunga, and Super Dragon Balls span across Universes 6 and 7.</li>
+                    </ul>
+
+                    <div class="row g-2">
+                        <div class="col-6">
+                            <img src="images/shenron.avif" alt="Shenron the Eternal Dragon" class="img-fluid border border-dark border-3" style="height: 120px; width: 100%; object-fit: cover;" onerror="this.src='https://placehold.co/300x120/198754/ffffff?text=SHENRON.JPG'">
+                        </div>
+                        <div class="col-6">
+                            <img src="images/dragonradar.webp" alt="Bulma's Dragon Radar" class="img-fluid border border-dark border-3" style="height: 120px; width: 100%; object-fit: cover;" onerror="this.src='https://placehold.co/300x120/0055ff/ffffff?text=DRAGON+RADAR.JPG'">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="container my-5" id="radar-game">
+        <div class="comic-panel p-4 bg-white">
+            <div class="d-flex justify-content-between align-items-center border-bottom border-dark border-3 pb-2 mb-3">
+                <h2 class="text-success m-0">📡 INTERACTIVE DRAGON RADAR</h2>
+                <span class="badge bg-warning text-dark border border-dark fs-5">BALLS FOUND: <span id="ball-count">0</span> / 7</span>
+            </div>
+            <p class="fw-bold">Click the radar sectors below to scan Earth and collect all 7 Dragon Balls before Frieza's army arrives!</p>
+
+            <div id="game-status" class="alert alert-warning border-dark border-2 fw-bold">
+                RADAR READY: Click any green grid sector to scan!
+            </div>
+
+            <div class="radar-grid mb-3" id="radar-board"></div>
+
+            <div class="d-flex justify-content-between align-items-center">
+                <span class="fw-bold">Scans Used: <span id="scan-count">0</span></span>
+                <button onclick="resetGame()" class="btn btn-dark btn-comic">RESET RADAR</button>
+            </div>
+        </div>
+    </div>
+
+    <footer class="bg-dark text-white text-center py-3 border-top border-warning border-4">
+        <p class="m-0 fw-bold">© 2026 Dragon Ball Comic Web System • IT ELEC 1 • Jierah Balleras</p>
+    </footer>
+
+    <script>
+        let ballLocations = [];
+        let foundCount = 0;
+        let scans = 0;
+
+        function initGame() {
+            const board = document.getElementById('radar-board');
+            board.innerHTML = '';
+            ballLocations = [];
+            foundCount = 0;
+            scans = 0;
+            document.getElementById('ball-count').innerText = foundCount;
+            document.getElementById('scan-count').innerText = scans;
+            document.getElementById('game-status').className = 'alert alert-warning border-dark border-2 fw-bold';
+            document.getElementById('game-status').innerText = 'RADAR READY: Click any green grid sector to scan!';
+
+            while (ballLocations.length < 7) {
+                let rand = Math.floor(Math.random() * 12);
+                if (!ballLocations.includes(rand)) {
+                    ballLocations.push(rand);
+                }
+            }
+
+            for (let i = 0; i < 12; i++) {
+                let btn = document.createElement('button');
+                btn.className = 'radar-sector';
+                btn.innerText = 'SECTOR ' + (i + 1);
+                btn.onclick = function() { scanSector(i, btn); };
+                board.appendChild(btn);
+            }
+        }
+
+        function scanSector(index, btnElement) {
+            if (btnElement.disabled || foundCount === 7) return;
+            btnElement.disabled = true;
+            scans++;
+            document.getElementById('scan-count').innerText = scans;
+
+            if (ballLocations.includes(index)) {
+                foundCount++;
+                btnElement.classList.add('found');
+                btnElement.innerText = '🟠 ' + foundCount + '-STAR!';
+                document.getElementById('ball-count').innerText = foundCount;
+                document.getElementById('game-status').className = 'alert alert-success border-dark border-2 fw-bold';
+                document.getElementById('game-status').innerText = 'BINGO! You discovered Dragon Ball #' + foundCount + '!';
+
+                if (foundCount === 7) {
+                    document.getElementById('game-status').innerText = '🐉 ALL 7 DRAGON BALLS COLLECTED IN ' + scans + ' SCANS! SHENRON HAS BEEN SUMMONED!';
+                }
+            } else {
+                btnElement.style.backgroundColor = '#222';
+                btnElement.style.color = '#777';
+                btnElement.innerText = 'EMPTY';
+                document.getElementById('game-status').className = 'alert alert-danger border-dark border-2 fw-bold';
+                document.getElementById('game-status').innerText = 'NO SIGNAL: Only rocks and dinosaurs in Sector ' + (index + 1) + '. Keep scanning!';
+            }
+        }
+
+        function resetGame() {
+            initGame();
+        }
+
+        initGame();
+    </script>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
